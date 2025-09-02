@@ -24,5 +24,5 @@ It allows users to log in, view quiz rules, attempt multiple-choice questions, a
 ## 🚀 How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/Quiz-Application-Java.git
+   git clone https://github.com/<Bhumika-Chaudhary04>/Quiz-Application-Java.git
    cd Quiz-Application-Java/src
