@@ -1,0 +1,20 @@
+# Ignore build output
+/build/
+build/
+
+# Ignore NetBeans project files
+/nbproject/private/
+/nbproject/configs/
+/nbproject/var/
+/nbproject/private.xml
+
+# Ignore class files
+*.class
+
+# Ignore logs
+*.log
+
+# Ignore IDE settings
+*.iml
+.idea/
+.vscode/
